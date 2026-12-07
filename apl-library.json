@@ -1,0 +1,20 @@
+{
+  "name": "crate",
+  "package": "crate",
+  "version": "1.0.0",
+  "title": "مكتبة crate — مكتبة crate للغة APL للغة APL",
+  "description": "مكتبة crate للغة APL. كلمات عربية للغة APL تلف حزمة crate.",
+  "entry": "crate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crate"
+}
