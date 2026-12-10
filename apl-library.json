@@ -3,7 +3,7 @@
  "package": "crate",
  "version": "1.0.0",
  "title": "مكتبة crate للغة APL",
- "description": "مكتبة crate للغة APL. كلمات عربية للغة APL تلف حزمة crate.",
+ "description": "التعامل مع CrateDB بأسماء عربية: حاويات الملفات الثنائية وإدارتها.",
  "entry": "crate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
